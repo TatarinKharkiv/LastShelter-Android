@@ -1,0 +1,16 @@
+{
+  "buildingLimit":500,
+  "gridRadius":7,
+  "resourceRespawnSeconds":300,
+  "harvestIntervalSeconds":1.2,
+  "recipes":[
+    {"id":"axe","displayName":"Каменный топор","resultId":"axe","resultCount":1,"resultDurability":100,"costs":[{"itemId":"wood","count":3},{"itemId":"stone","count":2}]},
+    {"id":"pickaxe","displayName":"Кирка","resultId":"pickaxe","resultCount":1,"resultDurability":100,"costs":[{"itemId":"wood","count":4},{"itemId":"stone","count":3}]}
+  ],
+  "buildings":[
+    {"id":"foundation","displayName":"Фундамент","needsFoundation":false,"maxHealth":300,"costs":[{"itemId":"wood","count":4},{"itemId":"stone","count":2}]},
+    {"id":"wall","displayName":"Деревянная стена","needsFoundation":true,"maxHealth":200,"costs":[{"itemId":"wood","count":5}]},
+    {"id":"door","displayName":"Дверь базы","needsFoundation":true,"maxHealth":160,"costs":[{"itemId":"wood","count":6}]},
+    {"id":"workbench","displayName":"Верстак","needsFoundation":true,"maxHealth":200,"costs":[{"itemId":"wood","count":8},{"itemId":"stone","count":4}]}
+  ]
+}

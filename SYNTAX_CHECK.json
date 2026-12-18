@@ -1,0 +1,5 @@
+{
+  "syntax_check": "not_run_dependencies_unavailable",
+  "compilation": "not_run",
+  "unity_tests": "not_run"
+}

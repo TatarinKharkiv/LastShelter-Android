@@ -1,0 +1,1 @@
+{"name":"LastShelter.Editor","references":["LastShelter.Core","LastShelter.Demo"],"includePlatforms":["Editor"]}

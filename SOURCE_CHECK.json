@@ -1,0 +1,12 @@
+{
+  "source_files": 26,
+  "assemblies": 4,
+  "item_definitions": 7,
+  "editmode_tests_provided": 89,
+  "json_and_assembly_references": "passed",
+  "delimiter_check": "passed",
+  "external_assembly_required": "Unity.ugui (com.unity.ugui); availability_not_verified",
+  "unity_compilation": "not_run_unity_unavailable",
+  "editmode_execution": "not_run_unity_unavailable",
+  "android_and_visual_validation": "not_run_unity_unavailable"
+}

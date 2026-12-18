@@ -1,0 +1,6 @@
+{
+  "name": "LastShelter.Core",
+  "rootNamespace": "LastShelter",
+  "references": [],
+  "autoReferenced": true
+}
